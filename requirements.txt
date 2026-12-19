@@ -1,5 +1,5 @@
 numpy
 pandas
-streamlit==1.3.2
+streamlit
 flask
-scikit-learn
+scikit-learn==1.3.2
